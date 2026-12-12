@@ -2,23 +2,23 @@
 # This is a YML file. Be careful when editing. Check your edits in a YAML checker like    #
 # the one at http://yaml-online-parser.appspot.com                                        #
 parkour:
-  start-set: "<green>Point de départ défini !</green>"
-  end-set: "<green>Point d'arrivée défini !</green>"
-  already-set: "<red>Les points de départ et d'arrivée sont déjà définis ! Cassez-en un pour réinitialiser.</red>"
-  start-removed: "<aqua>Point de départ supprimé !</aqua>"
-  end-removed: "<aqua>Point d'arrivée supprimé !</aqua>"
-  resetting-start-end: "<yellow>Réinitialisation des points de départ et d'arrivée !</yellow>"
-  start: "<aqua>Début du parkour !</aqua>"
-  no-start-yet: "<red>Il n'y a pas de point de départ configuré.</red>"
-  no-end-yet: "<red>Il n'y a pas de point d'arrivée configuré.</red>"
-  to-start: "<light_purple>Pour commencer, marchez sur la plaque de pression dorée.</light_purple>"
-  session-ended: "<red>Ton session de parkour a pris fin.</red>"
+  start-set: "<green>Départ défini !</green>"
+  end-set: "<green>Arrivée définie !</green>"
+  already-set: "<red>Le départ et l'arrivée sont déjà définis ! Casse l'un des deux pour le redéfinir.</red>"
+  start-removed: "<aqua>Départ supprimé !</aqua>"
+  end-removed: "<aqua>Arrivée supprimée !</aqua>"
+  resetting-start-end: "<yellow>Réinitialisation du départ et de l'arrivée !</yellow>"
+  start: "<aqua>C'est parti pour le parkour !</aqua>"
+  no-start-yet: "<red>Aucun départ n'a encore été défini.</red>"
+  no-end-yet: "<red>Aucune arrivée n'a encore été définie.</red>"
+  to-start: "<light_purple>Pour commencer, marche sur la plaque de pression en or.</light_purple>"
+  session-ended: "<red>Ta session de parkour est terminée.</red>"
   end: "<green>Fin du parkour !</green>"
   you-took: "<light_purple>Tu as mis [number] !</light_purple>"
-  start-before-end: "<aqua>Tu devez commencer avant de terminer !</aqua>"
-  checkpoint: "<yellow>Point de contrôle !</yellow>"
-  checkpoint-set: "<green>Point de contrôle défini !</green>"
-  set-the-end: "<red>Définir le point d'arrivée</red>"
+  start-before-end: "<aqua>Tu dois commencer avant de pouvoir finir !</aqua>"
+  checkpoint: "<yellow>Point de passage !</yellow>"
+  checkpoint-set: "<green>Point de passage enregistré !</green>"
+  set-the-end: "<red>Définis la plaque d'arrivée</red>"
   hours: "heures"
   minutes: "minutes"
   seconds: "secondes"
@@ -26,378 +26,378 @@ parkour:
   minutes-short: "m"
   seconds-short: "s"
   courses:
-    description: "Choisissez-en un et essayez !"
-    gui-title: "Cours de Parkour"
+    description: "Choisis-en un et tente ta chance !"
+    gui-title: "Parcours"
     head-description: "<aqua>[runs] essais</aqua>"
   top:
-    gui-title: "Classement des Cours les Plus Rapides"
+    gui-title: "Classement des plus rapides"
     name-rank: "<aqua>[rank] - </aqua><light_purple>[name]</light_purple>"
     description: "<yellow>[number]</yellow>"
     your-rank: "<green>Ton classement : [number]</green>"
-    beat-previous-time: "<light_purple>Tu as battu ton temps précédent !</light_purple>"
-    did-not-beat-previous-time: "<aqua>Tu n'avez pas battu ton temps précédent !</aqua>"
+    beat-previous-time: "<light_purple>Tu as battu ton record !</light_purple>"
+    did-not-beat-previous-time: "<aqua>Tu n'as pas battu ton record !</aqua>"
   errors:
-    not-on-island: "<red>Tu devez être sur un cours de parkour pour faire cela</red>"
-    no-warp: "<red>Ce cours est déjà privé</red>"
-    not-in-run: "<red>Tu devez actuellement participer à un cours pour faire cela</red>"
+    not-on-island: "<red>Tu dois être sur un parcours de parkour pour faire ça</red>"
+    no-warp: "<red>Ce parcours est déjà privé</red>"
+    not-in-run: "<red>Tu dois être en train de faire un parcours pour faire ça</red>"
   warp:
-    set: "<light_purple>Point de téléportation défini ! Les joueurs peuvent maintenant voir ton cours !</light_purple>"
-    replaced: "<yellow>Point de téléportation défini ! Ancien point désactivé !</yellow>"
-    removed: "<red>Point de téléportation supprimé. Les joueurs ne verront plus ton cours.</red>"
-    warping: "<green>Téléportation vers le cours !</green>"
-    no-warp: "<red>Il n'y a pas de point de téléportation défini pour ce cours !</red>"
-    unknown-course: "<red>Cours inconnu !</red>"
+    set: "<light_purple>Point de warp défini ! Les joueurs peuvent maintenant voir ton parcours !</light_purple>"
+    replaced: "<yellow>Point de warp défini ! L'ancien point est désactivé !</yellow>"
+    removed: "<red>Point de warp supprimé. Les joueurs ne verront plus ton parcours.</red>"
+    warping: "<green>Téléportation vers le parcours !</green>"
+    no-warp: "<red>Aucun warp n'est défini pour ce parcours !</red>"
+    unknown-course: "<red>Parcours inconnu !</red>"
   quit:
-    success: "<yellow>Tu as quitté ta session et pouvez à nouveau utiliser les commandes</yellow>"
+    success: "<yellow>Tu as abandonné ton essai, tu peux de nouveau utiliser les commandes</yellow>"
   general:
     errors:
-      no-island: "<red>Tu n'avez pas de cours !</red>"
-      player-has-island: '<red>Ce joueur a déjà un cours !</red>'
-      player-has-no-island: "<red>Ce joueur n'a pas de cours !</red>"
-      already-have-island: '<red>Tu as déjà un cours !</red>'
-      no-safe-location: '<red>Aucun endroit sûr trouvé dans le cours !</red>'
-      not-owner: "<red>Tu n'êtes pas le propriétaire de ton équipe !</red>"
+      no-island: "<red>Tu n'as pas de parcours !</red>"
+      player-has-island: '<red>Ce joueur a déjà un parcours !</red>'
+      player-has-no-island: "<red>Ce joueur n'a pas de parcours !</red>"
+      already-have-island: '<red>Tu as déjà un parcours !</red>'
+      no-safe-location: '<red>Aucun endroit sûr trouvé sur le parcours !</red>'
+      not-owner: "<red>Tu n'es pas le propriétaire de ton équipe !</red>"
   commands:
     parkour:
       courses:
-        description: afficher les cours disponibles à jouer et pour se téléporter
+        description: affiche les parcours disponibles pour y jouer ou s'y téléporter
       cleartop:
-        description: effacer le classement des dix meilleurs de ton cours ou supprimer le score d'un joueur
+        description: efface le top 10 de ton parcours ou en retire le score d'un joueur
         parameters: <nom du joueur>
       setwarp:
-        description: définit le point de téléportation et rend ton cours public
+        description: définit le point de warp et rend ton parcours public
       warp:
-        description: Se téléporter vers un cours par son nom ou au début si tu es dans un
-        parameters: <nom du cours>
+        description: te téléporte vers un parcours par son nom, ou au départ si tu es sur un parcours
+        parameters: <nom du parcours>
       removewarp:
-        description: supprime le point de téléportation et rend ton cours privé
+        description: supprime le point de warp et rend ton parcours privé
       help:
-        description: Commencer un cours de parkour ou se téléporter vers ton cours
+        description: commence un parcours de parkour ou te téléporte vers ton parcours
       go:
-        parameters: '[numéro du foyer]'
+        parameters: '[numéro de maison]'
       sethome:
-        parameters: '[numéro du foyer]'
+        parameters: '[numéro de maison]'
       top:
-        description: "Afficher le classement des meilleurs cours"
+        description: "affiche le classement des parcours"
       quit:
-        description: "Arrêter le chronomètre du cours actuel"
+        description: "arrête le chrono du parcours en cours"
     island:
       go:
-        parameters: '[numéro du foyer]'
-        description: te téléporter vers ton cours
-        teleport: '<green>Téléportation vers ton cours.</green>'
-        teleported: '<green>Teletransporté vers le foyer </green><yellow>#[number].</yellow>'
+        parameters: '[numéro de maison]'
+        description: te téléporte vers ton parcours
+        teleport: '<green>Téléportation vers ton parcours.</green>'
+        teleported: '<green>Tu as été téléporté à la maison </green><yellow>n° [number].</yellow>'
       help:
         description: la commande principale du parkour
       create:
-        description: créer un cours, en utilisant un plan optionnel (nécessite une permission)
+        description: crée un parcours, avec un plan au choix (nécessite une permission)
         parameters: <blueprint>
-        too-many-islands: "<red>Il y a trop de cours dans ce monde : il n'y a pas assez de place pour que le vôtre soit créé.</red>"
-        cannot-create-island: '<red>Un endroit n''a pas pu être trouvé à temps, veuillez réessayer...</red>'
-        unable-create-island: '<red>Ton cours n''a pas pu être généré, veuillez contacter un administrateur.</red>'
-        creating-island: '<green>Trouver un endroit pour ton cours...</green>'
+        too-many-islands: "<red>Il y a trop de parcours dans ce monde : il n'y a plus assez de place pour créer le tien.</red>"
+        cannot-create-island: "<red>Impossible de trouver un emplacement à temps, réessaie...</red>"
+        unable-create-island: "<red>Ton parcours n'a pas pu être généré, contacte un administrateur.</red>"
+        creating-island: '<green>Recherche d''un emplacement pour ton parcours...</green>'
         pasting:
           estimated-time: '<green>Durée estimée : </green><aqua>[number] </aqua><green>secondes.</green>'
-          blocks: '<green>Construire bloc par bloc : </green><aqua>[number] </aqua><green>blocs en tout...</green>'
-          entities: '<green>Remplissage avec des entités : </green><aqua>[number] </aqua><green>entités en tout...</green>'
-          done: '<green>C''est fait ! Ton cours est prêt et teattend !</green>'
-        pick: '<dark_green>Choisissez un cours</dark_green>'
-        unknown-blueprint: '<red>Ce plan n''a pas été chargé yet.</red>'
-        on-first-login: '<green>Bienvenue ! Nous commencerons à préparer ton cours dans quelques secondes.</green>'
-        you-can-teleport-to-your-island: '<green>Tu pouvez te téléporter vers ton cours quand tele désirez.</green>'
+          blocks: '<green>Construction bloc par bloc : </green><aqua>[number] </aqua><green>blocs en tout...</green>'
+          entities: '<green>Ajout des entités : </green><aqua>[number] </aqua><green>entités en tout...</green>'
+          done: '<green>C''est fait ! Ton parcours est prêt et t''attend !</green>'
+        pick: '<dark_green>Choisis un parcours</dark_green>'
+        unknown-blueprint: '<red>Ce plan n''a pas encore été chargé.</red>'
+        on-first-login: '<green>Bienvenue ! On commence à préparer ton parcours dans quelques secondes.</green>'
+        you-can-teleport-to-your-island: '<green>Tu peux te téléporter vers ton parcours quand tu veux.</green>'
       info:
-        description: afficher des informations sur ton cours ou le cours du joueur
+        description: affiche les infos de ton parcours ou de celui d'un joueur
         parameters: <player>
       near:
-        description: afficher le nom des cours voisins autour de toi
+        description: affiche le nom des parcours voisins
         parameters: ''
-        the-following-islands: '<green>Les cours suivants sont à proximité :</green>'
-        syntax: '<gold>[direction]: </gold><green>[name]</green>'
+        the-following-islands: '<green>Parcours à proximité :</green>'
+        syntax: '<gold>[direction] : </gold><green>[name]</green>'
         north: Nord
         south: Sud
         east: Est
         west: Ouest
-        no-neighbors: '<red>Il n''y a pas de cours à proximité !</red>'
+        no-neighbors: '<red>Tu n''as aucun parcours voisin !</red>'
       reset:
-        description: réinitialiser ton cours et supprimer l'ancien
+        description: recommence ton parcours et supprime l'ancien
         parameters: <blueprint>
-        none-left: '<red>Tu n''avez plus de réinitialisations !</red>'
-        resets-left: '<red>Tu as encore </red><aqua>[number] </aqua><red>réinitialisations</red>'
+        none-left: '<red>Tu n''as plus de réinitialisations !</red>'
+        resets-left: '<red>Il te reste </red><aqua>[number] </aqua><red>réinitialisations</red>'
         confirmation: |-
-          <red>Es-tu sûr de vouloir faire cela ?
-          </red><red>Tous les membres du cours seront expulsés, tedevrez les réinviter.
-          </red><red>Il n'y a pas de retour en arrière : une fois ton cours actuel supprimé, il n'y aura <bold>aucun </bold></red> <red>moyen de le récupérer plus tard.</red>
-        kicked-from-island: '<red>Tu as été expulsé de ton cours en [gamemode] parce que le propriétaire le réinitialise.</red>'
+          <red>Tu es sûr de vouloir faire ça ?
+          </red><red>Tous les membres du parcours seront expulsés, tu devras les réinviter ensuite.
+          </red><red>Pas de retour en arrière : une fois ton parcours actuel supprimé, il n'y aura <bold>aucun </bold></red> <red>moyen de le récupérer.</red>
+        kicked-from-island: '<red>Tu as été expulsé de ton parcours en [gamemode] parce que le propriétaire le réinitialise.</red>'
       sethome:
-        description: définir ton point de foyer de téléportation
-        must-be-on-your-island: '<red>Tu devez être sur ton cours pour définir un foyer !</red>'
-        num-homes: '<red>Les foyers peuvent être de 1 à [number].</red>'
-        home-set: '<gold>Le foyer de ton cours a été défini à ton emplacement actuel.</gold>'
+        description: définit ton point de téléportation (maison)
+        must-be-on-your-island: '<red>Tu dois être sur ton parcours pour définir ta maison !</red>'
+        num-homes: '<red>Les maisons vont de 1 à [number].</red>'
+        home-set: '<gold>La maison de ton parcours a été définie à ta position actuelle.</gold>'
         nether:
-          not-allowed: '<red>Tu n''êtes pas autorisé à définir ton foyer dans le Nether.</red>'
-          confirmation: '<red>Es-tu sûr de vouloir définir ton foyer dans le Nether ?</red>'
+          not-allowed: '<red>Tu n''as pas le droit de définir ta maison dans le Nether.</red>'
+          confirmation: '<red>Tu es sûr de vouloir définir ta maison dans le Nether ?</red>'
         the-end:
-          not-allowed: '<red>Tu n''êtes pas autorisé à définir ton foyer dans l''End.</red>'
-          confirmation: '<red>Es-tu sûr de vouloir définir ton foyer dans l''End ?</red>'
-        parameters: '[numéro du foyer]'
+          not-allowed: '<red>Tu n''as pas le droit de définir ta maison dans l''End.</red>'
+          confirmation: '<red>Tu es sûr de vouloir définir ta maison dans l''End ?</red>'
+        parameters: '[numéro de maison]'
       setname:
-        description: définir un nom pour ton cours
-        name-too-short: '<red>Trop court. La taille minimale est de [number] caractères.</red>'
-        name-too-long: '<red>Trop long. La taille maximale est de [number] caractères.</red>'
-        name-already-exists: '<red>Il y a déjà un cours avec ce nom !</red>'
+        description: donne un nom à ton parcours
+        name-too-short: '<red>Trop court. Il faut au moins [number] caractères.</red>'
+        name-too-long: '<red>Trop long. Pas plus de [number] caractères.</red>'
+        name-already-exists: '<red>Un parcours porte déjà ce nom !</red>'
         parameters: <name>
-        success: '<green>Le nom de ton cours est désormais </green><aqua>[name]</aqua><green>.</green>'
+        success: '<green>Ton parcours s''appelle maintenant </green><aqua>[name]</aqua><green>.</green>'
       resetname:
-        description: réinitialiser le nom de ton cours
-        success: '<green>Le nom de ton cours a été réinitialisé avec succès.</green>'
+        description: réinitialise le nom de ton parcours
+        success: '<green>Le nom de ton parcours a été réinitialisé.</green>'
       team:
-        description: gérer ton équipe
+        description: gère ton équipe
         coop:
-          description: faire d'un joueur un membre coop de ton cours
+          description: donne à un joueur le rang coop sur ton parcours
           parameters: <player>
-          cannot-coop-yourself: '<red>Tu ne peux pas te rendre coop toi-même !</red>'
-          already-has-rank: '<red>Le joueur a déjà un rang !</red>'
-          you-are-a-coop-member: '<dark_green>Tu as été rendu coop par </dark_green><aqua>[name]</aqua><green>.</green>'
-          success: '<green>Tu as rendu </green><aqua>[name]</aqua><green> coop.</green>'
-          name-has-invited-you: '<green>[name] ta invité à rejoindre un membre coop de ton cours.</green>'
+          cannot-coop-yourself: '<red>Tu ne peux pas te mettre coop toi-même !</red>'
+          already-has-rank: '<red>Ce joueur a déjà un rang !</red>'
+          you-are-a-coop-member: '<dark_green>Tu as été mis coop par </dark_green><aqua>[name]</aqua><green>.</green>'
+          success: '<green>Tu as mis </green><aqua>[name]</aqua><green> coop.</green>'
+          name-has-invited-you: '<green>[name] t''a invité à devenir membre coop de son parcours.</green>'
         uncoop:
-          description: supprimer le rang coop d'un joueur
+          description: retire le rang coop d'un joueur
           parameters: <player>
           cannot-uncoop-yourself: '<red>Tu ne peux pas te retirer le rang coop !</red>'
-          cannot-uncoop-member: '<red>Tu ne pouvez pas retirer le rang coop à un membre de l''équipe !</red>'
-          player-not-cooped: '<red>Le joueur n''est pas coop !</red>'
-          you-are-no-longer-a-coop-member: '<red>Tu n''êtes plus membre coop du cours de [name].</red>'
-          all-members-logged-off: '<red>Tous les membres du cours se sont déconnectés, tu ne jouez donc plus en coop avec [name].</red>'
-          success: '<aqua>[name] </aqua><green>n''est plus membre coop de ton cours.</green>'
-          is-full: '<red>Tu ne pouvez pas faire quelqu''un d''autre coop.</red>'
+          cannot-uncoop-member: '<red>Tu ne peux pas retirer le rang coop à un membre de l''équipe !</red>'
+          player-not-cooped: '<red>Ce joueur n''est pas coop !</red>'
+          you-are-no-longer-a-coop-member: '<red>Tu n''es plus membre coop du parcours de [name].</red>'
+          all-members-logged-off: '<red>Tous les membres du parcours se sont déconnectés, tu n''es donc plus membre coop du parcours de [name].</red>'
+          success: '<aqua>[name] </aqua><green>n''est plus membre coop de ton parcours.</green>'
+          is-full: '<red>Tu ne peux mettre personne d''autre en coop.</red>'
         trust:
-          description: donner à un joueur un rang de confiance sur ton cours
+          description: donne à un joueur le rang de confiance sur ton parcours
           parameters: <player>
-          trust-in-yourself: '<red>Crois en toi !</red>'
-          name-has-invited-you: '<green>[name] ta invité à rejoindre un membre approuvé de ton cours.</green>'
-          player-already-trusted: '<red>Le joueur est déjà approuvé !</red>'
-          you-are-trusted: '<dark_green>Tu as été approuvé par </dark_green><aqua>[name]</aqua><green>!</green>'
-          success: '<green>Tu as approuvé </green><aqua>[name]</aqua><green>.</green>'
-          is-full: '<red>Tu ne pouvez pas approuver quelqu''un d''autre.</red>'
+          trust-in-yourself: '<red>Aie confiance en toi !</red>'
+          name-has-invited-you: '<green>[name] t''a invité à devenir membre de confiance de son parcours.</green>'
+          player-already-trusted: '<red>Ce joueur est déjà de confiance !</red>'
+          you-are-trusted: '<dark_green>Tu es maintenant de confiance pour </dark_green><aqua>[name]</aqua><green> !</green>'
+          success: '<green>Tu fais maintenant confiance à </green><aqua>[name]</aqua><green>.</green>'
+          is-full: '<red>Tu ne peux ajouter personne d''autre en confiance.</red>'
         invite:
-          description: inviter un joueur à rejoindre ton cours
+          description: invite un joueur à rejoindre ton parcours
           invitation-sent: '<green>Invitation envoyée à </green><aqua>[name]</aqua><green>.</green>'
           removing-invite: '<red>Suppression de l''invitation.</red>'
-          name-has-invited-you: '<green>[name] ta invité à rejoindre son cours.</green>'
-          to-accept-or-reject: '<green>Faites /[label] team accept pour accepter, ou /[label] team reject pour refuser</green>'
-          you-will-lose-your-island: '<red>ATTENTION ! Tu perdrez ton cours si teacceptez !</red>'
+          name-has-invited-you: '<green>[name] t''a invité à rejoindre son parcours.</green>'
+          to-accept-or-reject: '<green>Tape /[label] team accept pour accepter, ou /[label] team reject pour refuser</green>'
+          you-will-lose-your-island: '<red>ATTENTION ! Tu perdras ton parcours si tu acceptes !</red>'
           errors:
-            cannot-invite-self: '<red>Tu ne peux pas te inviter toi-même !</red>'
-            cooldown: '<red>Tu ne pouvez pas inviter cette personne pendant encore [number] secondes.</red>'
-            island-is-full: '<red>Ton cours est plein, tu ne pouvez inviter personne d''autre.</red>'
-            none-invited-you: '<red>Personne ne ta invité :c.</red>'
+            cannot-invite-self: '<red>Tu ne peux pas t''inviter toi-même !</red>'
+            cooldown: '<red>Tu ne peux pas inviter cette personne avant [number] secondes.</red>'
+            island-is-full: '<red>Ton parcours est plein, tu ne peux inviter personne d''autre.</red>'
+            none-invited-you: '<red>Personne ne t''a invité :c.</red>'
             you-already-are-in-team: '<red>Tu es déjà dans une équipe !</red>'
             already-on-team: '<red>Ce joueur est déjà dans une équipe !</red>'
             invalid-invite: '<red>Cette invitation n''est plus valide, désolé.</red>'
             you-have-already-invited: '<red>Tu as déjà invité ce joueur !</red>'
           parameters: <player>
-          you-can-invite: '<green>Tu pouvez inviter [number] autres joueurs.</green>'
+          you-can-invite: '<green>Tu peux encore inviter [number] joueurs.</green>'
           accept:
-            description: accepter une invitation
-            you-joined-island: '<green>Tu as rejoint un cours ! Utilise </green><aqua>/[label] team </aqua><green>pour voir les autres membres.</green>'
-            name-joined-your-island: '<green>[name] a rejoint ton cours !</green>'
+            description: accepte une invitation
+            you-joined-island: '<green>Tu as rejoint un parcours ! Utilise </green><aqua>/[label] team </aqua><green>pour voir les autres membres.</green>'
+            name-joined-your-island: '<green>[name] a rejoint ton parcours !</green>'
             confirmation: |-
-              <red>Es-tu sûr de vouloir accepter cette invitation ?
-              </red><red><bold>Tu vas <underlined>PERDRE </underlined></bold></red><red><bold>ton cours actuel !</bold></red>
+              <red>Tu es sûr de vouloir accepter cette invitation ?
+              </red><red><bold>Tu vas <underlined>PERDRE </underlined></bold></red><red><bold>ton parcours actuel !</bold></red>
           reject:
-            description: rejeter une invitation
-            you-rejected-invite: '<green>Tu as rejeté l''invitation à rejoindre un cours.</green>'
-            name-rejected-your-invite: '<red>[name] a rejeté ton invitation !</red>'
+            description: refuse une invitation
+            you-rejected-invite: '<green>Tu as refusé l''invitation à rejoindre un parcours.</green>'
+            name-rejected-your-invite: '<red>[name] a refusé ton invitation !</red>'
           cancel:
-            description: annuler l'invitation en attente
+            description: annule l'invitation en attente à rejoindre ton parcours
         leave:
-          cannot-leave: '<red>Les propriétaires ne peuvent pas partir ! Devenez d''abord membre, ou expulsez tous les membres.</red>'
-          description: quitter ton cours
-          left-your-island: '<red>[name] </red><red>a quitté ton cours</red>'
-          success: '<green>Tu as quitté ce cours.</green>'
+          cannot-leave: '<red>Le propriétaire ne peut pas partir ! Deviens d''abord simple membre, ou expulse tous les membres.</red>'
+          description: quitte ton parcours
+          left-your-island: '<red>[name] </red><red>a quitté ton parcours</red>'
+          success: '<green>Tu as quitté ce parcours.</green>'
         kick:
-          description: expulser un membre de ton cours
+          description: expulse un membre de ton parcours
           parameters: <player>
-          owner-kicked: '<red>Le propriétaire ta expulsé du cours en [gamemode] !</red>'
-          cannot-kick: '<red>Tu ne peux pas te expulser toi-même !</red>'
-          success: '<aqua>[name] </aqua><green>a été expulsé de ton cours.</green>'
+          owner-kicked: '<red>Le propriétaire t''a expulsé du parcours en [gamemode] !</red>'
+          cannot-kick: '<red>Tu ne peux pas t''expulser toi-même !</red>'
+          success: '<aqua>[name] </aqua><green>a été expulsé de ton parcours.</green>'
         demote:
-          description: rétrograder un joueur de ton cours
+          description: fait descendre d'un rang un joueur de ton parcours
           parameters: <player>
           errors:
-            cant-demote-yourself: '<red>Tu ne peux pas te rétrograder !</red>'
-          failure: '<red>Le joueur ne peut pas être rétrogradé davantage !</red>'
-          success: '<green>Tu as rétrogradé [name] à [rank]</green>'
+            cant-demote-yourself: '<red>Tu ne peux pas te rétrograder toi-même !</red>'
+          failure: '<red>Ce joueur ne peut pas descendre plus bas !</red>'
+          success: '<green>[name] a été rétrogradé au rang [rank]</green>'
         promote:
-          description: promouvoir un joueur de ton cours
+          description: fait monter d'un rang un joueur de ton parcours
           parameters: <player>
-          failure: '<red>Le joueur ne peut pas être promu davantage !</red>'
-          success: '<green>Tu as promu [name] à [rank]</green>'
+          failure: '<red>Ce joueur ne peut pas monter plus haut !</red>'
+          success: '<green>[name] a été promu au rang [rank]</green>'
         setowner:
-          description: transférer la propriété de ton cours à un membre
+          description: transfère la propriété de ton parcours à un membre
           errors:
-            cant-transfer-to-yourself: '<red>Tu ne peux pas te transférer la propriété ! </red><gray>(<italic> Eh bien, en fait, tepourriez... Mais nous ne voulons pas que tele fassiez. Parce que c''est inutile.</italic></gray> <gray>)</gray>'
-            target-is-not-member: '<red>Ce joueur ne fait pas partie de ton équipe !</red>'
-          name-is-the-owner: '<green>[name] est maintenant le propriétaire du cours !</green>'
+            cant-transfer-to-yourself: '<red>Tu ne peux pas te transférer la propriété à toi-même ! </red><gray>(<italic> Bon, en vrai, tu pourrais... Mais on ne veut pas que tu le fasses. Parce que ça ne sert à rien.</italic></gray> <gray>)</gray>'
+            target-is-not-member: '<red>Ce joueur ne fait pas partie de l''équipe de ton parcours !</red>'
+          name-is-the-owner: '<green>[name] est maintenant le propriétaire du parcours !</green>'
           parameters: <player>
-          you-are-the-owner: '<green>Tu es maintenant le propriétaire du cours !</green>'
+          you-are-the-owner: '<green>Tu es maintenant le propriétaire du parcours !</green>'
       ban:
-        description: bannir un joueur de ton cours
+        description: bannit un joueur de ton parcours
         parameters: <player>
-        cannot-ban-yourself: '<red>Tu ne peux pas te bannir !</red>'
+        cannot-ban-yourself: '<red>Tu ne peux pas te bannir toi-même !</red>'
         cannot-ban: '<red>Ce joueur ne peut pas être banni.</red>'
-        cannot-ban-member: '<red>Expulsez d''abord le membre de l''équipe, puis bannissez-le.</red>'
-        cannot-ban-more-players: '<red>Tu as atteint la limite de ban, tu ne pouvez pas en bannir d''autres de ton cours.</red>'
-        player-already-banned: '<red>Le joueur est déjà banni.</red>'
-        player-banned: '<aqua>[name]</aqua><red> est maintenant banni de ton cours.</red>'
-        owner-banned-you: '<aqua>[name]</aqua><red> ta banni de son cours !</red>'
-        you-are-banned: '<aqua>Tu es banni de ce cours !</aqua>'
+        cannot-ban-member: '<red>Expulse d''abord ce membre de l''équipe, puis bannis-le.</red>'
+        cannot-ban-more-players: '<red>Tu as atteint la limite de bannissements, tu ne peux plus bannir personne de ton parcours.</red>'
+        player-already-banned: '<red>Ce joueur est déjà banni.</red>'
+        player-banned: '<aqua>[name]</aqua><red> est maintenant banni de ton parcours.</red>'
+        owner-banned-you: '<aqua>[name]</aqua><red> t''a banni de son parcours !</red>'
+        you-are-banned: '<aqua>Tu es banni de ce parcours !</aqua>'
       unban:
-        description: débannir un joueur de ton cours
+        description: débannit un joueur de ton parcours
         parameters: <player>
-        cannot-unban-yourself: '<red>Tu ne peux pas te débannir !</red>'
-        player-not-banned: '<red>Le joueur n''est pas banni.</red>'
-        player-unbanned: '<aqua>[name]</aqua><green> n''est plus banni de ton cours.</green>'
-        you-are-unbanned: '<aqua>[name]</aqua><green> ta débanni de son cours !</green>'
+        cannot-unban-yourself: '<red>Tu ne peux pas te débannir toi-même !</red>'
+        player-not-banned: '<red>Ce joueur n''est pas banni.</red>'
+        player-unbanned: '<aqua>[name]</aqua><green> n''est plus banni de ton parcours.</green>'
+        you-are-unbanned: '<aqua>[name]</aqua><green> t''a débanni de son parcours !</green>'
       banlist:
-        description: lister les joueurs bannis
-        noone: '<green>Personne n''est banni de ce cours.</green>'
-        the-following: '<aqua>Les joueurs suivants sont bannis :</aqua>'
+        description: affiche les joueurs bannis
+        noone: '<green>Personne n''est banni de ce parcours.</green>'
+        the-following: '<aqua>Joueurs bannis :</aqua>'
         names: '<red>[line]</red>'
-        you-can-ban: '<aqua>Tu pouvez bannir jusqu''à </aqua><yellow>[number] </yellow><aqua>autres joueurs.</aqua>'
+        you-can-ban: '<aqua>Tu peux encore bannir jusqu''à </aqua><yellow>[number] </yellow><aqua>joueurs.</aqua>'
       settings:
-        description: afficher les paramètres du cours
+        description: affiche les paramètres du parcours
       language:
-        description: sélectionner la langue
+        description: choisit ta langue
         parameters: '[language]'
         not-available: '<red>Cette langue n''est pas disponible.</red>'
-        already-selected: '<red>Tu utilise déjà cette langue.</red>'
+        already-selected: '<red>Tu utilises déjà cette langue.</red>'
       expel:
-        description: expulser un joueur de ton cours
+        description: expulse un visiteur de ton parcours
         parameters: <player>
-        cannot-expel-yourself: '<red>Tu ne peux pas te expulser !</red>'
+        cannot-expel-yourself: '<red>Tu ne peux pas t''expulser toi-même !</red>'
         cannot-expel: '<red>Ce joueur ne peut pas être expulsé.</red>'
-        cannot-expel-member: '<red>Tu ne pouvez pas expulser un membre de l''équipe !</red>'
-        not-on-island: '<red>Ce joueur n''est pas sur ton cours !</red>'
-        player-expelled-you: '<aqua>[name]</aqua><red> ta expulsé du cours !</red>'
-        success: '<green>Tu as expulsé </green><aqua>[name] </aqua><green>du cours.</green>'
+        cannot-expel-member: '<red>Tu ne peux pas expulser un membre de l''équipe !</red>'
+        not-on-island: '<red>Ce joueur n''est pas sur ton parcours !</red>'
+        player-expelled-you: '<aqua>[name]</aqua><red> t''a expulsé du parcours !</red>'
+        success: '<green>Tu as expulsé </green><aqua>[name] </aqua><green>du parcours.</green>'
     admin:
       team:
         add:
-          name-has-island: '<red>[name] a un cours. Désinscrivez-teou supprimez-les d''abord !</red>'
+          name-has-island: '<red>[name] a déjà un parcours. Désenregistre-le ou supprime-le d''abord !</red>'
         setowner:
-          description: transfère la propriété du cours au joueur
-          already-owner: '<red>Le joueur est déjà le propriétaire de ce cours !</red>'
+          description: transfère la propriété du parcours au joueur
+          already-owner: '<red>Ce joueur est déjà le propriétaire de ce parcours !</red>'
       range:
-        description: Commande admin du rayon du cours
+        description: commande admin de la zone du parcours
         display:
-          description: Afficher/masquer les indicateurs du rayon du cours
+          description: affiche/masque les indicateurs de zone du parcours
           hint: |-
-            <red>Les icônes Red Barrier </red><white>montrent la limite de rayon protégé actuelle.
+            <red>Les icônes de barrière rouges </red><white>montrent la limite actuelle de la zone protégée.
             </white><gray>Les particules grises </gray><white>montrent la limite maximale.
-            </white><green>Les particules vertes </green><white>montrent le rayon protégé par défaut si le rayon de protection diffère.</white>
+            </white><green>Les particules vertes </green><white>montrent la zone protégée par défaut, si elle est différente de la zone actuelle.</white>
         set:
-          description: Définit le rayon protégé du cours
+          description: définit la zone protégée du parcours
         reset:
-          description: Réinitialise le rayon protégé à la valeur par défaut du monde
+          description: remet la zone protégée à la valeur par défaut du monde
       register:
         parameters: <player>
-        description: enregistrer un joueur sur le cours sans propriétaire où tu es
-        registered-island: '<green>Joueur enregistré sur le cours à [xyz].</green>'
-        already-owned: '<red>La zone est déjà possédée par un autre joueur !</red>'
-        no-island-here: '<red>Il n''y a pas de cours ici. Confirmez pour en faire un.</red>'
-        in-deletion: '<red>Cet espace est en cours de suppression. Essayez plus tard.</red>'
+        description: attribue au joueur le parcours sans propriétaire où tu te trouves
+        registered-island: '<green>Joueur enregistré sur le parcours en [xyz].</green>'
+        already-owned: '<red>Cette zone appartient déjà à un autre joueur !</red>'
+        no-island-here: '<red>Il n''y a pas de parcours de joueur ici. Confirme pour en créer un.</red>'
+        in-deletion: '<red>Cet espace est en cours de régénération. Réessaie plus tard.</red>'
       unregister:
-        description: désenregistrer le propriétaire d'un cours, mais garder les blocs
-        unregistered-island: '<green>Joueur désenregistré du cours à [xyz].</green>'
+        description: retire le propriétaire d'un parcours, mais garde les blocs tels quels
+        unregistered-island: '<green>Joueur retiré du parcours en [xyz].</green>'
       info:
-        description: obtenir des informations sur l'endroit où tu es ou sur le joueur
-        no-island: '<red>Tu n''êtes pas dans un cours enregistré maintenant...</red>'
-        island-location: 'Emplacement de la zone : [xyz]'
-        island-coords: 'Coordonnées de la zone : [xz1] à [xz2]'
-        is-spawn: La zone est un cours de spawn
+        description: affiche des infos sur l'endroit où tu es ou sur un joueur
+        no-island: '<red>Tu n''es pas dans un parcours enregistré en ce moment...</red>'
+        island-location: 'Position de la zone : [xyz]'
+        island-coords: 'Coordonnées de la zone : de [xz1] à [xz2]'
+        is-spawn: Cette zone est le spawn
       setrange:
-        description: définir le rayon du cours du joueur
-        range-updated: Rayon de la zone mis à jour à [number]
+        description: définit la taille de la zone du parcours d'un joueur
+        range-updated: Taille de la zone mise à jour à [number]
       tp:
-        description: se téléporter sur le cours d'un joueur
+        description: te téléporte sur le parcours d'un joueur
       getrank:
-        description: obtenir le rang d'un joueur dans son cours
-        rank-is: '<green>Le rang est [rank] dans son cours.</green>'
+        description: affiche le rang d'un joueur sur son parcours
+        rank-is: '<green>Son rang sur son parcours : [rank].</green>'
       setrank:
-        description: définir le rang d'un joueur dans son cours
+        description: définit le rang d'un joueur sur son parcours
       setspawn:
-        description: définir un cours comme spawn pour ce monde
-        already-spawn: '<red>Ce cours est déjà un spawn !</red>'
-        no-island-here: '<red>Il n''y a pas de cours enregistré ici.</red>'
-        confirmation: '<red>Es-tu sûr de vouloir définir ce cours comme spawn pour ce monde ?</red>'
+        description: fait d'un parcours le spawn de ce monde
+        already-spawn: '<red>Ce parcours est déjà un spawn !</red>'
+        no-island-here: '<red>Il n''y a pas de parcours enregistré ici.</red>'
+        confirmation: '<red>Tu es sûr de vouloir faire de ce parcours le spawn de ce monde ?</red>'
       delete:
-        description: supprime un joueur et régénère son cours
-        deleted-island: '<green>Zone à </green><yellow>[xyz] </yellow><green>a été régénérée avec succès.</green>'
+        description: supprime un joueur et régénère son parcours
+        deleted-island: '<green>La zone en </green><yellow>[xyz] </yellow><green>a bien été régénérée.</green>'
   protection:
     flags:
       PARKOUR_CREATIVE:
         description: |-
-          <green>Active/désactive le mode créatif
-          </green><green>à la fin du cours et
-          </green><green>en entrant sur le cours
+          <green>Active/désactive le passage en mode
+          </green><green>Créatif à la fin du parcours et
+          </green><green>en entrant sur le parcours
           </green>
-        name: "Mode Créatif Parkour"
+        name: "Mode Créatif du parkour"
       ELYTRA:
-        description: Basculer l'utilisation
+        description: Active/désactive l'utilisation
       ENDERMAN_GRIEFING:
         description: |-
           <green>Les Endermen peuvent retirer
-          </green><green>les blocs</green>
+          </green><green>des blocs</green>
       ENTER_EXIT_MESSAGES:
-        description: Afficher les messages d'entrée et de sortie
-        island: "Cours de [name]"
+        description: Affiche les messages d'entrée et de sortie
+        island: "Parcours de [name]"
         name: Messages d'entrée/sortie
-        now-entering: '<green>Tu entrez dans </green><aqua>[name]</aqua><green>.</green>'
-        now-entering-your-island: '<green>Tu entrez dans ton cours.</green>'
-        now-leaving: '<green>Tu quittez </green><aqua>[name]</aqua><green>.</green>'
-        now-leaving-your-island: '<green>Tu quittez ton cours.</green>'
+        now-entering: '<green>Tu entres dans </green><aqua>[name]</aqua><green>.</green>'
+        now-entering-your-island: '<green>Tu entres dans ton parcours.</green>'
+        now-leaving: '<green>Tu quittes </green><aqua>[name]</aqua><green>.</green>'
+        now-leaving-your-island: '<green>Tu quittes ton parcours.</green>'
       GEO_LIMIT_MOBS:
         description: |-
-          <green>Supprimer les créatures qui sortent
+          <green>Supprime les créatures qui sortent
           </green><green>de la zone protégée
           </green><green>du joueur</green>
-        name: '<yellow>Limiter les créatures au cours du joueur</yellow>'
+        name: '<yellow>Limiter les créatures au parcours du joueur</yellow>'
       ISLAND_RESPAWN:
         description: |-
           <green>Les joueurs réapparaissent
-          </green><green>dans leur cours</green>
-        name: Réapparition du cours
+          </green><green>sur leur parcours</green>
+        name: Réapparition sur le parcours
       LOCK:
-        name: Verrouiller le cours du joueur
+        name: Verrouiller le parcours du joueur
       OFFLINE_REDSTONE:
-        description: "<green>Lorsque désactivé, la redstone\n</green><green>ne fonctionnera pas dans les cours\n</green><green>où tous les membres sont hors ligne.\n</green><green>Peut réduire le lag.   </green>"
+        description: "<green>Si désactivé, la redstone\n</green><green>ne fonctionne pas sur les parcours\n</green><green>dont tous les membres sont hors ligne.\n</green><green>Peut aider à réduire le lag.   </green>"
       PISTON_PUSH:
         description: |-
-          <green>Permettre aux pistons de pousser
-          </green><green>les blocs en dehors du cours d'un joueur</green>
+          <green>Autorise les pistons à pousser
+          </green><green>des blocs hors du parcours d'un joueur</green>
       PVP_OVERWORLD:
         description: |-
-          <red>Activer/désactiver le PVP
-          </red><red>dans le cours protégé.</red>
+          <red>Active/désactive le PvP
+          </red><red>sur le parcours protégé.</red>
       REMOVE_MOBS:
         description: |-
-          <green>Supprimer les monstres lors
-          </green><green>de la téléportation vers un cours</green>
+          <green>Supprime les monstres quand
+          </green><green>tu te téléportes sur un parcours</green>
       PREVENT_TELEPORT_WHEN_FALLING:
         description: |-
-          <green>Empêcher les joueurs de se téléporter
-          </green><green>s'ils tombent.</green>
-        hint: '<red>Tu ne peux pas te téléporter pendant que tetombez !</red>'
-    locked: '<red>Ce cours est verrouillé !</red>'
+          <green>Empêche les joueurs de se téléporter
+          </green><green>pendant qu'ils tombent.</green>
+        hint: '<red>Tu ne peux pas te téléporter pendant que tu tombes !</red>'
+    locked: '<red>Ce parcours est verrouillé !</red>'
     protected: '<red>Zone protégée : [description]</red>'
     panel:
       PROTECTION:
         title: '<gold>Protection</gold>'
         description: |-
           <green>Paramètres de protection
-          </green><green>pour ce cours</green>
+          </green><green>de ce parcours</green>
       SETTING:
         description: |-
           <green>Paramètres généraux
-          </green><green>pour ce cours</green>
+          </green><green>de ce parcours</green>
